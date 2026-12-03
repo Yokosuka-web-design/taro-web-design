@@ -15,7 +15,7 @@
 <meta property="og:description" content="横須賀のお店の英語版ホームページ制作。米軍基地で働くスタッフが作ります。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.yokosuka-web-design.com/">
-<meta property="og:image" content="https://www.yokosuka-web-design.com/ogp.png">
+<meta property="og:image" content="https://www.yokosuka-web-design.com/ogp.png?v=2">
 <link rel="canonical" href="https://www.yokosuka-web-design.com/">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -926,6 +926,24 @@
   }
   footer{color:var(--muted);border-top:1px solid rgba(255,255,255,.06)}
   .hero h1 .glow{background:var(--glow);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 24px rgba(241,223,174,.45))}
+
+  /* ===== レビュー修正（2026-12-04） ===== */
+  #problem,#ba{display:none!important}
+  .btn .i-tel,.sbtn .i-tel{flex:none;margin-right:8px;vertical-align:-3px}
+  .btn{display:inline-flex;align-items:center;justify-content:center}
+  .ph-empty{display:grid;place-items:center;width:100%;height:100%}
+  .ph-logo{width:46%;height:auto;opacity:.95}
+  .profile-photo img + .ph-empty{display:none}
+  @media (max-width:640px){
+    .hero{padding-top:96px!important;min-height:auto}
+    .hero .wrap > div > *{order:10}
+    .hero-tag{order:1!important;margin-bottom:16px}
+    .hero h1{order:2!important;margin-bottom:12px}
+    .hero .btns{order:3!important;margin-bottom:12px}
+    .hero .reassure{order:4!important;margin:0 0 18px}
+    .hero .medals{order:5!important}
+    .hero .en-sub{order:6!important;margin:0 0 10px!important}
+  }
 </style>
 </head>
 <body>
@@ -1012,7 +1030,7 @@
     <path id="blob" fill="url(#yg)" d="M300,80C410,80,520,170,520,300S420,520,300,520,80,430,80,300,190,80,300,80Z"/></svg>
   <div class="wrap">
     <div>
-      <div class="hero-tag reveal"><i></i>いまこの瞬間も、英語で検索されています</div>
+      <div class="hero-tag reveal"><i></i>横須賀のお店の、英語版ホームページ制作</div>
       <h1>
         <span class="line"><span>英語版のホームページが</span></span>
         <span class="line"><span>ない今日も、基地のお客様は</span></span>
@@ -1027,7 +1045,7 @@
         <div class="medal"><small>やりとり</small><b>全部<em>日本語</em></b><i>英語ができなくてOK</i></div>
       </div>
       <div class="btns reveal delay-3">
-        <a href="tel:09030652371" class="btn btn-us btn-call magnet">📞 無料で試作を頼む</a>
+        <a href="tel:09030652371" class="btn btn-us btn-call magnet"><svg class="i-tel" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg>無料で試作を頼む</a>
         <a href="#calc" class="btn btn-ghost magnet">うちの店、毎月いくら逃してる？ →</a>
       </div>
       <p class="reassure reveal delay-3">試作は<b>0円</b>。見てから決めて、<b>断ってもOK</b>。しつこい営業はしません。</p>
@@ -1072,13 +1090,6 @@
 </section>
 
 <!-- ===== Statement（newfolk風） ===== -->
-<section class="statement" id="statement">
-  <div class="wrap">
-    <div class="st-meta"><span>YOKOSUKA, JAPAN</span><span>35.2813° N, 139.6722° E</span><span>EST. ON BASE 14 YEARS</span></div>
-    <p class="st-big" id="stBig" aria-label="Be found. Be chosen. Be visited."><span><i>Be found.</i></span><span><i>Be chosen.</i></span><span><i>Be visited.</i></span></p>
-    <p class="st-jp"><b>見つけてもらう。選んでもらう。来てもらう。</b>英語で探している人に、あなたのお店を最初に見つけてもらう。そのために、基地の人が知りたいことから逆算して、伝わるホームページを作ります。</p>
-  </div>
-</section>
 
 <!-- ===== Giant marquee (STAND FOUNDATION 風) ===== -->
 <div class="giant" aria-hidden="true">
@@ -1113,6 +1124,42 @@
       <p class="ck-msg" id="ckMsg">押すと、ここに結果が出ます。</p>
     </div>
     <span class="ck-arrow" aria-hidden="true"></span>
+  </div>
+</section>
+
+<section class="showcase" id="works">
+  <div class="wrap">
+    <p class="eyebrow reveal">Sample work</p>
+    <h2 class="reveal">見てください。<br>これが、<span class="mark">あなたのお店の英語版</span>です。</h2>
+    <p class="lead reveal">業種を選ぶと、スマホの中身が切り替わります。画面の「EN / 日本語」も押してみてください。<small>（お店はすべて架空のサンプルです）</small></p>
+
+    <div class="sc-tabs reveal" role="tablist">
+      <button class="sc-tab on" data-k="ramen" role="tab"><img src="img/samples/ramen-hero.jpg" alt=""><span><b>ラーメン店</b><i>Menya Sakura</i></span></button>
+      <button class="sc-tab" data-k="salon" role="tab"><img src="img/samples/salon-hero.jpg" alt=""><span><b>美容室</b><i>Salon Kaze</i></span></button>
+      <button class="sc-tab" data-k="izakaya" role="tab"><img src="img/samples/izakaya-hero.jpg" alt=""><span><b>居酒屋</b><i>Izakaya Minato</i></span></button>
+    </div>
+
+    <div class="sc-stage">
+      <ol class="sc-points" id="scPoints"></ol>
+
+      <div class="sc-phone-wrap reveal">
+        <div class="sc-chip c1">✓ English menu</div>
+        <div class="sc-chip c2">✓ Tap to call</div>
+        <div class="sc-chip c3">✓ Google Maps</div>
+        <div class="sc-phone">
+          <div class="sc-notch"></div>
+          <div class="sc-screen" id="scScreen">
+            <div class="sc-inner" id="scInner"></div>
+          </div>
+        </div>
+        <p class="sc-hint">画面にふれると止まります</p>
+      </div>
+    </div>
+
+    <div class="sc-cta reveal">
+      <p>このレベルの英語版を、<b>あなたのお店でも無料で試作</b>します。</p>
+      <a href="tel:09030652371" class="btn btn-us btn-call magnet"><svg class="i-tel" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg>うちの店でも作ってほしい</a>
+    </div>
   </div>
 </section>
 
@@ -1176,7 +1223,7 @@
         <p class="calc-v"><span id="lossM">¥0</span><small> / 月</small></p>
         <p class="calc-y">1年にすると <b id="lossY">¥0</b></p>
         <p class="calc-x" id="lossX"></p>
-        <a href="tel:09030652371" class="btn btn-us btn-call">📞 この損、止める相談をする</a>
+        <a href="tel:09030652371" class="btn btn-us btn-call"><svg class="i-tel" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg>この損、止める相談をする</a>
         <button type="button" class="calc-share" id="calcShare">𝕏 結果をシェアする</button>
       </div>
     </div>
@@ -1195,7 +1242,7 @@
       <li class="reveal delay-1"><b>02</b><h3>無料で試作版をつくる</h3><p>お店の情報をもとに、英語版のイメージをつくってお見せします。</p></li>
       <li class="reveal delay-2"><b>03</b><h3>気に入ったら公開</h3><p>納得できなければ、断っていただいて終わりです。</p></li>
     </ol>
-    <div class="offer-cta reveal"><a href="tel:09030652371" class="btn btn-us btn-call magnet">📞 無料の試作をお願いする</a><a class="btn btn-line line-only" target="_blank" rel="noopener">LINEで店名を送る</a><span>090-3065-2371</span></div>
+    <div class="offer-cta reveal"><a href="tel:09030652371" class="btn btn-us btn-call magnet"><svg class="i-tel" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg>無料の試作をお願いする</a><a class="btn btn-line line-only" target="_blank" rel="noopener">LINEで店名を送る</a><span>090-3065-2371</span></div>
   </div>
 </section>
 
@@ -1222,7 +1269,7 @@
           <div class="row"><span>Hours</span><b>11:00 – 22:00</b></div>
           <div class="row"><span>Closed</span><b>Tuesdays</b></div>
           <div class="row"><span>Payment</span><b>Cash / Card</b></div>
-          <div class="cta">📞 Call to Reserve</div>
+          <div class="cta"><svg class="i-tel" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg>Call to Reserve</div>
         </div>
         <div class="handle"></div>
         <input type="range" min="0" max="100" value="50" id="baRange" aria-label="ビフォー・アフターを比較">
@@ -1264,6 +1311,14 @@
 </section>
 
 <!-- ===== Why ===== -->
+<section class="statement" id="statement">
+  <div class="wrap">
+    <div class="st-meta"><span>YOKOSUKA, JAPAN</span><span>35.2813° N, 139.6722° E</span><span>EST. ON BASE 14 YEARS</span></div>
+    <p class="st-big" id="stBig" aria-label="Be found. Be chosen. Be visited."><span><i>Be found.</i></span><span><i>Be chosen.</i></span><span><i>Be visited.</i></span></p>
+    <p class="st-jp"><b>見つけてもらう。選んでもらう。来てもらう。</b>英語で探している人に、あなたのお店を最初に見つけてもらう。そのために、基地の人が知りたいことから逆算して、伝わるホームページを作ります。</p>
+  </div>
+</section>
+
 <section class="why" id="why">
   <div class="wrap">
     <p class="eyebrow reveal" style="color:var(--us-light)">Why us</p>
@@ -1345,12 +1400,12 @@
       <div class="service service-ja reveal">
         <div class="s-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.5-7-12a7 7 0 0114 0c0 5.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></div>
         <div><h3>Googleマップの英語情報を整える</h3><p>基地の人が最初に見る、Googleマップのお店情報（英語の紹介文・営業時間・メニュー写真など）を整えます。ホームページを作る前の、小さな一歩としてもおすすめです。</p></div>
-        <a href="tel:09030652371" class="btn btn-outline">📞 マップの相談をする</a>
+        <a href="tel:09030652371" class="btn btn-outline"><svg class="i-tel" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg>マップの相談をする</a>
       </div>
       <div class="service service-ja reveal">
         <div class="s-icon"><span class="ja-mark">あ</span></div>
         <div><h3>日本語だけのホームページも作れます</h3><p>「英語は今はいらない」「まずは日本語のホームページがほしい」というお店も大歓迎です。日本語だけで作って、あとから英語ページを足すこともできます。</p></div>
-        <a href="tel:09030652371" class="btn btn-outline">📞 日本語サイトの相談をする</a>
+        <a href="tel:09030652371" class="btn btn-outline"><svg class="i-tel" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg>日本語サイトの相談をする</a>
       </div>
     </div>
   </div>
@@ -1358,41 +1413,6 @@
 
 <!-- ===== Works / Showcase =====
      ※ お店はすべて架空のサンプルです（写真：Pexels）。実際に掲載の了承をもらったお店ができたら追加してください。 -->
-<section class="showcase" id="works">
-  <div class="wrap">
-    <p class="eyebrow reveal">Sample work</p>
-    <h2 class="reveal">見てください。<br>これが、<span class="mark">あなたのお店の英語版</span>です。</h2>
-    <p class="lead reveal">業種を選ぶと、スマホの中身が切り替わります。画面の「EN / 日本語」も押してみてください。<small>（お店はすべて架空のサンプルです）</small></p>
-
-    <div class="sc-tabs reveal" role="tablist">
-      <button class="sc-tab on" data-k="ramen" role="tab"><img src="img/samples/ramen-hero.jpg" alt=""><span><b>ラーメン店</b><i>Menya Sakura</i></span></button>
-      <button class="sc-tab" data-k="salon" role="tab"><img src="img/samples/salon-hero.jpg" alt=""><span><b>美容室</b><i>Salon Kaze</i></span></button>
-      <button class="sc-tab" data-k="izakaya" role="tab"><img src="img/samples/izakaya-hero.jpg" alt=""><span><b>居酒屋</b><i>Izakaya Minato</i></span></button>
-    </div>
-
-    <div class="sc-stage">
-      <ol class="sc-points" id="scPoints"></ol>
-
-      <div class="sc-phone-wrap reveal">
-        <div class="sc-chip c1">✓ English menu</div>
-        <div class="sc-chip c2">✓ Tap to call</div>
-        <div class="sc-chip c3">✓ Google Maps</div>
-        <div class="sc-phone">
-          <div class="sc-notch"></div>
-          <div class="sc-screen" id="scScreen">
-            <div class="sc-inner" id="scInner"></div>
-          </div>
-        </div>
-        <p class="sc-hint">画面にふれると止まります</p>
-      </div>
-    </div>
-
-    <div class="sc-cta reveal">
-      <p>このレベルの英語版を、<b>あなたのお店でも無料で試作</b>します。</p>
-      <a href="tel:09030652371" class="btn btn-us btn-call magnet">📞 うちの店でも作ってほしい</a>
-    </div>
-  </div>
-</section>
 
 <!-- ===== Price =====
      ※ 金額は最新のプランに合わせて書き換えてください -->
@@ -1464,10 +1484,34 @@
 <section id="profile">
   <div class="wrap profile">
     <!-- 顔写真：img/profile.jpg（正方形・横800px程度）を置くと自動で表示されます -->
-    <div class="profile-photo reveal"><img src="img/profile.jpg" alt="小山 太郎" onerror="this.remove()"><span class="ph-empty">PHOTO</span><span class="tag">Hi, I'm Taro 👋</span></div>
+    <div class="profile-photo reveal"><img src="img/profile.jpg" alt="小山 太郎" onerror="this.remove()"><span class="ph-empty"><svg class="ph-logo" viewBox="0 0 200 200" role="img" aria-label="Yokosuka_web_design ロゴ">
+  <defs>
+    <path id="lgTopP" d="M30,100 A70,70 0 0 1 170,100"/>
+    <path id="lgBotP" d="M14,100 A86,86 0 0 0 186,100"/>
+    <clipPath id="lgClipP"><circle cx="100" cy="100" r="47"/></clipPath>
+  </defs>
+  <circle class="lg-disc" cx="100" cy="100" r="97" fill="#000" stroke="#fff" stroke-width="3.5"/>
+  <g class="lg-ring">
+    <text fill="#fff" font-family="Inter,Arial,sans-serif" font-weight="900" font-size="23" letter-spacing="2.5" text-anchor="middle"><textPath href="#lgTopP" startOffset="50%">YOKOSUKA</textPath></text>
+    <text fill="#fff" font-family="Inter,Arial,sans-serif" font-weight="900" font-size="20" letter-spacing="1.5" text-anchor="middle"><textPath href="#lgBotP" startOffset="50%">WEB_DESIGN</textPath></text>
+    <text fill="#fff" font-size="13" text-anchor="middle" x="22" y="105">★</text>
+    <text fill="#fff" font-size="13" text-anchor="middle" x="178" y="105">★</text>
+  </g>
+  <circle cx="100" cy="100" r="56" fill="#fff"/>
+  <circle cx="100" cy="100" r="49" fill="#000"/>
+  <g class="lg-globe" clip-path="url(#lgClipP)" fill="none" stroke="#fff" stroke-width="4.5">
+    <path pathLength="1" d="M100,50 V150"/>
+    <ellipse pathLength="1" cx="100" cy="100" rx="22" ry="50"/>
+    <ellipse pathLength="1" cx="100" cy="100" rx="40" ry="50"/>
+    <path pathLength="1" d="M50,100 H150"/>
+    <path pathLength="1" d="M52,78 Q100,70 148,78"/>
+    <path pathLength="1" d="M52,122 Q100,130 148,122"/>
+  </g>
+</svg></span><span class="tag">Hi, I'm Taro</span></div>
     <div class="reveal delay-1">
       <p class="eyebrow">Message</p>
-      <h2>小山 太郎<br><span class="en" style="font-size:16px;color:var(--muted);font-weight:600">Taro Koyama</span></h2>
+      <h2>小山 太郎</h2>
+      <p class="en" lang="en" style="font-size:16px;color:var(--muted);font-weight:600;margin:-12px 0 16px">Taro Koyama</p>
       <p class="lead">横須賀の米軍基地で安全管理の仕事をしながら、地元のお店の英語化をお手伝いしています。基地の仲間から「お店の情報が英語で見つからない」という声を聞いたのがきっかけです。</p>
       <dl class="info-table">
         <dt>拠点</dt><dd>神奈川県横須賀市</dd>
@@ -1519,7 +1563,7 @@
       <p class="say-k">電話で伝えるのは、これだけ</p>
       <ol><li>お店の名前</li><li>気になっていること（なんでもOK）</li><li>折り返しやすい時間</li></ol>
     </div>
-    <a href="tel:09030652371" class="btn btn-us btn-call magnet reveal">📞 いますぐ無料で相談する</a>
+    <a href="tel:09030652371" class="btn btn-us btn-call magnet reveal"><svg class="i-tel" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg>いますぐ無料で相談する</a>
     <p class="line-alt line-only reveal">電話が苦手な方は <a class="line-link" target="_blank" rel="noopener">LINEで店名を送るだけ</a> でもOKです。</p>
 
     <div class="share reveal">
@@ -1527,7 +1571,7 @@
       <div class="share-btns">
         <a class="sbtn" id="shareX" target="_blank" rel="noopener">𝕏 でシェア</a>
         <a class="sbtn line" id="shareLine" target="_blank" rel="noopener">LINEで送る</a>
-        <button class="sbtn" id="copyLink" type="button">🔗 リンクをコピー</button>
+        <button class="sbtn" id="copyLink" type="button">リンクをコピー</button>
       </div>
     </div>
   </div>
@@ -1749,7 +1793,7 @@
       name: { en: 'Menya Sakura', ja: '麺屋さくら' },
       tag: { en: 'Rich tonkotsu ramen since 1998. 5 min walk from Yokosuka-Chuo Sta.', ja: '創業1998年の濃厚豚骨ラーメン。横須賀中央駅から徒歩5分。' },
       open: { en: 'Open now · until 22:00', ja: '営業中・22:00まで' },
-      act: { en: ['📞 Call', '🗺 Map', '🎫 How to order'], ja: ['📞 電話', '🗺 地図', '🎫 注文方法'] },
+      act: { en: ['<svg class="i-tel" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg>Call', '🗺 Map', '🎫 How to order'], ja: ['<svg class="i-tel" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg>電話', '🗺 地図', '🎫 注文方法'] },
       secA: { en: 'Popular menu', ja: '人気メニュー' },
       items: [
         { img: 'ramen-tonkotsu', en: 'Tonkotsu Ramen', ja: '豚骨ラーメン', p: '¥950' },
@@ -1757,7 +1801,7 @@
       secB: { en: 'How to order', ja: '注文の仕方' },
       steps: { en: ['Buy a ticket at the machine', 'Hand it to the staff', 'Enjoy your ramen!'], ja: ['券売機で食券を買う', 'スタッフに渡す', 'ラーメンを楽しむ'] },
       info: { en: [['Hours','11:00 – 22:00'],['Closed','Tuesdays'],['Payment','Cash / Card']], ja: [['営業時間','11:00 – 22:00'],['定休日','火曜日'],['お支払い','現金・カード']] },
-      foot: { en: '📞 Call us', ja: '📞 電話する' },
+      foot: { en: '<svg class="i-tel" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg>Call us', ja: '<svg class="i-tel" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg>電話する' },
       points: [
         ['食券機の買い方を英語で', '外国人のお客様がいちばん困る「食券」を、3ステップで案内。'],
         ['写真つきメニューと値段', '写真と英語名で、注文前から食べたいものが決まります。'],
@@ -1767,7 +1811,7 @@
       name: { en: 'Salon Kaze', ja: 'サロン風' },
       tag: { en: 'English-friendly hair salon near Yokosuka Base.', ja: '英語で相談できる、基地近くのヘアサロン。' },
       open: { en: 'Booking available today', ja: '本日ご予約できます' },
-      act: { en: ['📅 Book', '📞 Call', '🗺 Map'], ja: ['📅 予約', '📞 電話', '🗺 地図'] },
+      act: { en: ['📅 Book', '<svg class="i-tel" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg>Call', '🗺 Map'], ja: ['📅 予約', '<svg class="i-tel" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg>電話', '🗺 地図'] },
       secA: { en: 'Menu & price', ja: 'メニューと料金' },
       items: [
         { img: 'salon-cut', en: 'Cut & Style', ja: 'カット＆スタイリング', p: '¥4,400' },
@@ -1785,7 +1829,7 @@
       name: { en: 'Izakaya Minato', ja: '居酒屋みなと' },
       tag: { en: 'Local sake & charcoal-grilled yakitori in Yokosuka.', ja: '横須賀の地酒と、炭火焼き鳥の店。' },
       open: { en: 'Open tonight · 17:00 – 24:00', ja: '本日営業・17:00 – 24:00' },
-      act: { en: ['📞 Reserve', '🗺 Map', '🍶 Drinks'], ja: ['📞 予約', '🗺 地図', '🍶 お酒'] },
+      act: { en: ['<svg class="i-tel" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg>Reserve', '🗺 Map', '🍶 Drinks'], ja: ['<svg class="i-tel" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg>予約', '🗺 地図', '🍶 お酒'] },
       secA: { en: 'Recommended', ja: 'おすすめ' },
       items: [
         { img: 'izakaya-yakitori', en: 'Yakitori Set (5)', ja: '焼き鳥盛り（5本）', p: '¥980' },
@@ -1793,7 +1837,7 @@
       secB: { en: 'Good to know', ja: 'はじめての方へ' },
       steps: { en: ['Small appetizer (otoshi) ¥300 per person', 'English menu available — just ask', 'Smoking: outside only'], ja: ['お通し 1人300円', '英語メニューあり', '喫煙は店外のみ'] },
       info: { en: [['Hours','17:00 – 24:00'],['Closed','Sundays'],['Payment','Cash / Card']], ja: [['営業時間','17:00 – 24:00'],['定休日','日曜日'],['お支払い','現金・カード']] },
-      foot: { en: '📞 Reserve a table', ja: '📞 席を予約する' },
+      foot: { en: '<svg class="i-tel" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg>Reserve a table', ja: '<svg class="i-tel" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg>席を予約する' },
       points: [
         ['「お通し」を先に説明', '知らずに来ると誤解されがちな料金も、先に書けば不満になりません。'],
         ['支払い方法・喫煙を明記', '入る前の「大丈夫かな？」を全部なくします。'],
@@ -1867,7 +1911,7 @@
     const b = e.currentTarget;
     try { await navigator.clipboard.writeText(location.href); b.textContent = '✓ コピーしました'; }
     catch { b.textContent = 'コピーできませんでした'; }
-    setTimeout(() => b.textContent = '🔗 リンクをコピー', 2000);
+    setTimeout(() => b.textContent = 'リンクをコピー', 2000);
   });
 </script>
 <script src="https://cdn.jsdelivr.net/npm/motion@11.11.13/dist/motion.js"></script>
@@ -1956,7 +2000,7 @@
     if (window.Motion && !matchMedia('(prefers-reduced-motion: reduce)').matches) Motion.animate(n, { scale: [1.35, 1] }, { duration: .35, ease: [.22, 1, .36, 1] });
     msg.innerHTML = c === 0 ? '押すと、ここに結果が出ます。'
       : c <= 2 ? 'いま、英語で探している人の何人かが、<em>あなたのお店に気づかず通り過ぎている</em>かもしれません。'
-      : 'かなりの確率で、<em>毎月お客様を逃しています。</em>まずは無料の試作で、英語版を見てみてください。<br><a href="tel:09030652371" class="btn btn-us btn-call" style="margin-top:14px">📞 無料で試作を頼む</a>';
+      : 'かなりの確率で、<em>毎月お客様を逃しています。</em>まずは無料の試作で、英語版を見てみてください。<br><a href="tel:09030652371" class="btn btn-us btn-call" style="margin-top:14px"><svg class="i-tel" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg>無料で試作を頼む</a>';
   };
   boxes.forEach(b => b.addEventListener('change', upd));
 })();
