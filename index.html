@@ -859,6 +859,7 @@
   .hero::before{background:linear-gradient(180deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,.15) 45%,rgba(18,18,18,.0) 75%,#121212 100%)!important;z-index:1}
   .hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;opacity:0;transition:opacity 1.2s ease}
   .hero-video.on{opacity:1}
+  @media (max-width:767px){.hero-video{object-position:50% 100%}}
   .hero .wrap{grid-template-columns:minmax(0,1fr)!important;text-align:center;justify-items:center}
   .hero .wrap > div{width:100%;min-width:0}
   .hero .wrap > div{display:flex;flex-direction:column;align-items:center}
@@ -1001,7 +1002,7 @@
 <!-- ===== Hero ===== -->
 <section class="hero" id="top">
   <div class="hero-photo" aria-hidden="true"></div>
-  <video class="hero-video" id="heroVideo" muted loop playsinline preload="none" aria-hidden="true" data-src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260613_180732_a54afbf6-b30d-470e-861f-669871f09f67.mp4"></video>
+  <video class="hero-video" id="heroVideo" muted loop playsinline preload="none" aria-hidden="true" poster="img/hero-earth.jpg" data-src="img/hero-earth.mp4"></video>
   <div class="grid-bg"></div>
   <div class="spot" id="spot"></div>
   <div class="wordmark" aria-hidden="true"><span id="wordmark">YOKOSUKA&nbsp;WEB&nbsp;DESIGN&nbsp;&nbsp;YOKOSUKA&nbsp;WEB&nbsp;DESIGN&nbsp;&nbsp;</span></div>
@@ -2001,7 +2002,7 @@
   const v = document.getElementById('heroVideo');
   if (!v) return;
   const slow = navigator.connection && (navigator.connection.saveData || /2g/.test(navigator.connection.effectiveType || ''));
-  if (innerWidth < 768 || slow || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  if (slow || matchMedia('(prefers-reduced-motion: reduce)').matches) { v.classList.add('on'); return; }
   v.src = v.dataset.src;
   v.addEventListener('playing', () => v.classList.add('on'), { once: true });
   v.play().catch(() => {});
