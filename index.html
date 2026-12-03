@@ -22,7 +22,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Inter:wght@400;600;800;900&family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@600;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Geist:wght@400;500;600;700;800;900&family=Inter:wght@400;600;800;900&family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@600;700;900&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -833,6 +833,96 @@
   .st-jp b{font-family:"Noto Serif JP",serif;font-size:clamp(20px,2.6vw,26px);display:block;color:#fff;margin-bottom:10px}
   .why-num{font-family:"Inter",sans-serif!important;letter-spacing:.1em}
   footer .foot-logo{width:72px;height:72px;margin-bottom:12px}
+
+  /* ===== motionsites風：ダーク・シネマティック ===== */
+  :root{--text:#EDEDED;--muted:#A1A1AA;--gray:#18181B;--line:rgba(255,255,255,.09);--cream:#121212;--blue:#E9D8A6;--blue-soft:#1C1C20;--card:#18181B;--card-b:rgba(255,255,255,.08);--glow:linear-gradient(90deg,#FFFFFF 0%,#F6E7BE 35%,#D9BE7E 65%,#B9C8EE 100%)}
+  html,body{background:#121212}
+  body{color:var(--text);font-family:"Geist","Noto Sans JP",system-ui,sans-serif}
+  section,.numbers,footer,.offer,.compare-sec,.check{background-color:#121212!important}
+  h1,h2,h3,.loss h3,.bcard h3,.ba-text h3,.plan h3{font-family:"Noto Sans JP","Geist",sans-serif!important;font-weight:900!important;letter-spacing:-.01em}
+  h2 .mark{background:none!important;color:#F1DFAE;text-shadow:0 0 28px rgba(241,223,174,.35)}
+  .lead{color:var(--muted)}
+  .eyebrow{font-family:"Geist",sans-serif;font-size:11px;font-weight:600;letter-spacing:.14em;color:#F1DFAE!important;border:1px solid rgba(217,190,126,.55);border-radius:999px;padding:5px 14px;background:rgba(217,190,126,.07);box-shadow:0 0 18px rgba(217,190,126,.18)}
+  .eyebrow::before{content:none}
+
+  header,header.scrolled{background:rgba(18,18,18,.62);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 1px 0 rgba(255,255,255,.06)}
+  header.scrolled .logo,header .logo{color:#fff}
+  header.scrolled .logo span,header .logo span{color:#D9BE7E}
+  header.scrolled .nav ul a,.nav ul a{color:rgba(255,255,255,.78)}
+  header.scrolled .menu-btn span{background:#fff}
+  header.scrolled .clock{color:rgba(255,255,255,.6)}header.scrolled .clock b{color:#fff}
+  .nav-cta{background:#fff!important;color:#111!important;border-radius:999px}
+
+  /* Hero */
+  .hero{background:#000 radial-gradient(120% 60% at 50% 118%,rgba(120,160,255,.55) 0%,rgba(60,90,200,.25) 30%,transparent 60%);min-height:100svh;padding:130px 0 70px}
+  .hero-photo,.grid-bg,.phone-wrap,.scroll-hint{display:none!important}
+  .hero::before{background:linear-gradient(180deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,.15) 45%,rgba(18,18,18,.0) 75%,#121212 100%)!important;z-index:1}
+  .hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;opacity:0;transition:opacity 1.2s ease}
+  .hero-video.on{opacity:1}
+  .hero .wrap{grid-template-columns:minmax(0,1fr)!important;text-align:center;justify-items:center}
+  .hero .wrap > div{width:100%;min-width:0}
+  .hero .wrap > div{display:flex;flex-direction:column;align-items:center}
+  .hero-tag{font-family:"Geist",sans-serif;font-size:12px;border-color:rgba(217,190,126,.6);background:rgba(0,0,0,.35);box-shadow:0 0 22px rgba(217,190,126,.22);backdrop-filter:blur(8px)}
+  .hero h1{font-size:clamp(38px,6.6vw,88px);line-height:1.12;letter-spacing:-.03em}
+  .hero h1 .en-q{font-family:"Geist",sans-serif;font-weight:800;font-style:italic;background:var(--glow);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 22px rgba(241,223,174,.45));padding-right:.08em}
+  .hero .en-sub{font-family:"Geist",sans-serif;text-transform:uppercase;letter-spacing:.14em;font-size:12px!important;color:rgba(255,255,255,.72)!important}
+  .price-note b{color:#111}
+  .hero p{max-width:640px;margin-left:auto;margin-right:auto}
+  .hero .btns{justify-content:center}
+  .medals{justify-content:center;gap:10px;margin:4px 0 26px}
+  .medal{width:auto;height:auto;border-radius:999px;flex-direction:row;gap:8px;padding:9px 18px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);color:#fff;box-shadow:none;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+  .medal small{font-size:12px;color:rgba(255,255,255,.7)}
+  .medal b{font-family:"Geist",sans-serif;font-size:18px;color:#F1DFAE}
+  .medal b em{font-size:12px}
+  .medal i{display:none}
+  .reassure{text-align:center}
+  .pills{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:38px;padding:6px;border-radius:999px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);backdrop-filter:blur(10px)}
+  .pills a{font-family:"Geist","Noto Sans JP",sans-serif;font-size:13px;font-weight:600;padding:8px 16px;border-radius:999px;color:rgba(255,255,255,.75);transition:background .2s,color .2s}
+  .pills a:hover{background:rgba(255,255,255,.08);color:#fff}
+  .pills a.on{background:#fff;color:#111}
+
+  /* Buttons */
+  .btn{border-radius:999px!important}
+  .btn-us{background:linear-gradient(180deg,#FFFFFF 0%,#F1E6CC 100%)!important;color:#111!important;border:0!important;box-shadow:0 0 0 1px rgba(255,255,255,.3),0 10px 40px rgba(241,223,174,.28)!important}
+  .btn-us:hover{box-shadow:0 0 0 1px rgba(255,255,255,.5),0 14px 54px rgba(241,223,174,.45)!important}
+  .btn-ghost,.btn-outline{background:rgba(255,255,255,.06)!important;color:#fff!important;border:1px solid rgba(255,255,255,.16)!important;backdrop-filter:blur(10px)}
+
+  /* Statement */
+  .statement{background:#121212;text-align:center}
+  .st-meta{border-color:rgba(255,255,255,.1);font-family:"Geist",sans-serif}
+  .st-big{font-family:"Geist",sans-serif;font-weight:900;text-transform:uppercase;letter-spacing:-.045em;font-size:clamp(48px,10.5vw,156px);line-height:.95}
+  .st-big span:nth-child(2),.st-big span:nth-child(3){padding-left:0}
+  .st-big span:nth-child(2) i{background:var(--glow);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 30px rgba(241,223,174,.4))}
+  .st-big span:nth-child(3) i{font-style:italic}
+  .st-jp{margin:46px auto 0;text-align:center}
+
+  /* Cards */
+  .loss,.plan,.service,.bcard,.step,.faq details,.calc-box,.ck-list label,.greeting,.say,.offer-steps li,.chain-item,.compare .pane,.ck-result,.cmp-scroll{background:var(--card)!important;border:1px solid var(--card-b)!important;color:var(--text)}
+  .loss,.plan,.service,.bcard,.step,.faq details,.calc-box,.greeting,.offer-steps li,.chain-item{border-radius:24px!important}
+  .ck-list label:has(input:checked){border-color:rgba(217,190,126,.7)!important;box-shadow:0 0 30px rgba(217,190,126,.18)}
+  .ck-list input:checked + .ck-box{background:#F1DFAE;border-color:#F1DFAE}
+  .ck-list input:checked + .ck-box svg{stroke:#111}
+  .ck-list input:checked ~ span{color:#fff}
+  .ck-box{border-color:rgba(255,255,255,.3)}
+  .ck-arrow{border-top-color:#2a2a2e}
+  .plan.featured{background:linear-gradient(180deg,#1f1c16,#18181B)!important;border-color:rgba(217,190,126,.6)!important;box-shadow:0 0 50px rgba(217,190,126,.15)}
+  .cmp th,.cmp td{border-color:rgba(255,255,255,.07)}
+  .cmp thead th,.cmp tbody th{background:#1C1C20;color:var(--muted)}
+  .cmp td{color:#d4d4d8}
+  .cmp .us{background:rgba(217,190,126,.08)!important;color:#fff!important;border-left-color:#D9BE7E;border-right-color:#D9BE7E}
+  .cmp thead .us{background:linear-gradient(180deg,#fff,#F1E6CC)!important;color:#111!important}
+  .cmp tbody tr:last-child .us{border-bottom-color:#D9BE7E}
+  .numbers{border-color:rgba(255,255,255,.08)!important}
+  .numbers .stat .v{background:var(--glow);-webkit-background-clip:text;background-clip:text;color:transparent}
+  @media (max-width:640px){
+    .hero h1{font-size:clamp(28px,8.2vw,34px)!important;line-height:1.25}
+    .hero .btns{width:100%;flex-direction:column}
+    .hero .btns .btn{width:100%;justify-content:center;font-size:15px;white-space:nowrap}
+    .pills{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;max-width:100%;scrollbar-width:none}
+    .pills::-webkit-scrollbar{display:none}
+    .pills a{white-space:nowrap;flex:none}
+  }
+  footer{color:var(--muted);border-top:1px solid rgba(255,255,255,.06)}
 </style>
 </head>
 <body>
@@ -911,6 +1001,7 @@
 <!-- ===== Hero ===== -->
 <section class="hero" id="top">
   <div class="hero-photo" aria-hidden="true"></div>
+  <video class="hero-video" id="heroVideo" muted loop playsinline preload="none" aria-hidden="true" data-src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260613_180732_a54afbf6-b30d-470e-861f-669871f09f67.mp4"></video>
   <div class="grid-bg"></div>
   <div class="spot" id="spot"></div>
   <div class="wordmark" aria-hidden="true"><span id="wordmark">YOKOSUKA&nbsp;WEB&nbsp;DESIGN&nbsp;&nbsp;YOKOSUKA&nbsp;WEB&nbsp;DESIGN&nbsp;&nbsp;</span></div>
@@ -936,6 +1027,9 @@
         <a href="#check" class="btn btn-ghost magnet">うちの店は大丈夫？ 30秒チェック →</a>
       </div>
       <p class="reassure reveal delay-3">相談・試作は<b>0円</b>。<b>しつこい営業はしません。</b>見てから断ってもOKです。</p>
+      <nav class="pills reveal delay-3" aria-label="ページ内メニュー">
+        <a href="#check" class="on">30秒チェック</a><a href="#works">サンプル</a><a href="#compare-table">比較</a><a href="#price">料金</a><a href="#faq">よくある質問</a>
+      </nav>
     </div>
 
     <div class="phone-wrap reveal delay-2" aria-hidden="true">
@@ -1899,6 +1993,18 @@
   animate(logo.querySelector('.lg-ring'), { transform: ['rotate(-120deg)', 'rotate(0deg)'] }, { duration: 1.6, ease: [.22, 1, .36, 1] });
   logo.querySelector('.lg-ring').style.transformOrigin = '100px 100px';
   setTimeout(finish, 2300);
+})();
+</script>
+
+<script>
+(() => {
+  const v = document.getElementById('heroVideo');
+  if (!v) return;
+  const slow = navigator.connection && (navigator.connection.saveData || /2g/.test(navigator.connection.effectiveType || ''));
+  if (innerWidth < 768 || slow || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  v.src = v.dataset.src;
+  v.addEventListener('playing', () => v.classList.add('on'), { once: true });
+  v.play().catch(() => {});
 })();
 </script>
 </body>
