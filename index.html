@@ -659,19 +659,247 @@
   .sc-cta{margin-top:64px;padding-top:40px;border-top:1px solid rgba(201,169,98,.3);display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
   .sc-cta p{font-family:"Noto Serif JP",serif;font-size:clamp(18px,2.2vw,24px)}
   .sc-cta b{color:var(--us)}
+
+  /* ===== Agency layer（15社の良いところ） ===== */
+  /* 時計（Tricle / NEWFOLK） */
+  .clock{font-family:"Inter",sans-serif;font-size:11px;letter-spacing:.18em;color:rgba(255,255,255,.7);display:flex;align-items:center;gap:8px;margin-left:24px;margin-right:auto}
+  .clock i{width:6px;height:6px;border-radius:50%;background:var(--us);animation:pulse 2s infinite}
+  .clock b{color:#fff;font-weight:600;font-variant-numeric:tabular-nums}
+  header.scrolled .clock{color:var(--muted)}header.scrolled .clock b{color:var(--black)}
+  @media (max-width:1100px){.clock{display:none}}
+
+  /* 巨大ワードマーク（ATELIER-Q / NEWFOLK） */
+  .wordmark{position:absolute;left:0;right:0;bottom:6%;z-index:1;overflow:hidden;pointer-events:none;white-space:nowrap}
+  .wordmark span{display:inline-block;font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:600;font-size:clamp(120px,17vw,260px);line-height:.9;color:transparent;-webkit-text-stroke:1px rgba(201,169,98,.28);will-change:transform}
+  /* ゆらぎ（Leapy） */
+  .yuragi{position:absolute;right:-8%;top:-10%;width:min(62vw,760px);z-index:1;pointer-events:none;filter:blur(8px);opacity:.8}
+
+  /* 巨大マーキー（STAND FOUNDATION） */
+  .giant{background:var(--black);overflow:hidden;padding:22px 0;border-top:1px solid rgba(201,169,98,.25);border-bottom:1px solid rgba(201,169,98,.25)}
+  .giant-track{display:inline-flex;white-space:nowrap;animation:marq 40s linear infinite}
+  .giant-track span{font-family:"Anton",sans-serif;font-size:clamp(64px,10vw,150px);line-height:1;text-transform:uppercase;letter-spacing:.01em;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.55)}
+
+  /* マニフェスト（Orvante / UNOU） */
+  .manifesto{background:var(--black);color:#f4f4f4;padding:90px 0 120px}
+  .mf-bar{display:flex;justify-content:space-between;align-items:center;font-family:"Inter",sans-serif;font-size:12px;letter-spacing:.22em;color:rgba(255,255,255,.45);padding-bottom:22px;border-bottom:1px solid rgba(255,255,255,.14);margin-bottom:70px}
+  .mf-scroll{display:flex;align-items:center;gap:10px;color:#fff}
+  .mf-scroll i{width:26px;height:26px;border:1px solid rgba(255,255,255,.5);border-radius:50%;position:relative}
+  .mf-scroll i::after{content:"";position:absolute;left:50%;top:7px;width:1px;height:10px;background:#fff;transform:translateX(-50%);animation:drop 1.8s infinite}
+  .mf-text{font-family:"Noto Serif JP",serif;font-weight:700;font-size:clamp(28px,4.4vw,58px);line-height:1.55;letter-spacing:.02em;max-width:1000px}
+  .mf-text .w{color:#f4f4f4;transition:color .35s ease}
+  .js-motion .mf-text .w{color:#4a4a4a}
+  .js-motion .mf-text .w.on{color:#f4f4f4}
+  .mf-sub{margin-top:60px;font-family:"Cormorant Garamond",serif;font-size:clamp(20px,2.2vw,28px);color:#fff}
+  .mf-sub em{color:var(--us)}
+  @media (max-width:560px){.mf-bar span:first-child,.mf-bar span:last-child{display:none}.mf-bar{justify-content:center}}
+
+  /* 文字のメカニカルな出現（Kataoka） */
+  .ch{display:inline-block;will-change:transform}
+  .js-motion .split .ch{opacity:0;transform:translateY(.55em)}
+
+  /* 情報テーブル（NEWFOLK） */
+  .info-table{grid-template-columns:140px 1fr!important;gap:0!important;border-top:1px solid var(--line);margin-top:28px!important}
+  .info-table dt,.info-table dd{padding:14px 0;border-bottom:1px solid var(--line);margin:0}
+  .info-table dt{font-family:"Inter",sans-serif;font-size:12px;letter-spacing:.12em;color:var(--muted)}
+
+  /* 回転する円形CTA（ATELIER-Q） */
+  .float-cta{display:none!important}
+  .cta-badge{position:fixed;right:28px;bottom:28px;z-index:45;width:124px;height:124px;border-radius:50%;background:var(--navy);color:var(--us);display:grid;place-items:center;box-shadow:0 18px 40px rgba(0,0,0,.35);transform:scale(0);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+  .cta-badge.show{transform:scale(1)}
+  .cta-badge:hover{transform:scale(1.07)}
+  .cb-ring{position:absolute;inset:0;width:100%;height:100%;animation:spin 16s linear infinite}
+  .cb-ring text{font-family:"Inter",sans-serif;font-size:9.6px;font-weight:700;letter-spacing:.2em;fill:var(--us)}
+  .cb-core{width:56px;height:56px;border-radius:50%;background:linear-gradient(135deg,#E2C98C,#B8964F);color:var(--black);display:grid;place-items:center;transition:transform .3s}
+  .cta-badge:hover .cb-core{transform:rotate(-12deg)}
+  .cta-badge:focus-visible,.tabbar a:focus-visible{outline:2px solid #fff;outline-offset:3px}
+
+  /* モバイル下部タブバー（Leapy） */
+  .tabbar{display:none}
+  @media (max-width:960px){
+    .cta-badge{display:none}
+    .tabbar{display:grid;grid-template-columns:1fr 1fr 1fr 1.6fr;position:fixed;left:10px;right:10px;bottom:10px;z-index:45;background:rgba(11,21,48,.94);backdrop-filter:blur(10px);border:1px solid rgba(201,169,98,.35);border-radius:14px;padding:6px;gap:4px;padding-bottom:calc(6px + env(safe-area-inset-bottom))}
+    .tabbar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:50px;border-radius:10px;font-size:11px;font-weight:700;color:rgba(255,255,255,.85)}
+    .tabbar a svg{width:20px;height:20px}
+    .tabbar .tb-call{flex-direction:row;gap:6px;font-size:13px;background:linear-gradient(135deg,#E2C98C,#B8964F);color:var(--black)}
+    .tabbar .tb-line{display:none}
+    .has-line .tabbar .tb-line{display:flex!important}
+    .tabbar{grid-template-columns:1fr 1fr 1.6fr}
+    .has-line .tabbar{grid-template-columns:1fr 1fr 1fr 1.6fr}
+    footer{padding-bottom:96px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    .js-motion .mf-text .w{color:#f4f4f4}
+    .js-motion .split .ch{opacity:1;transform:none}
+    .cta-badge{transform:scale(1)}
+  }
+
+  /* ===== 同業の成功サイト型（2026-12） ===== */
+  .wordmark,.yuragi,.giant,#manifesto,#yokosuka,.clock{display:none!important}
+  .medals{display:flex;gap:14px;margin:6px 0 26px;flex-wrap:wrap}
+  .medal{width:104px;height:104px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;
+    background:radial-gradient(circle at 35% 30%,#F1DFAE,#C9A962 55%,#9C7E40);color:#1a1405;box-shadow:0 10px 30px rgba(0,0,0,.35),inset 0 0 0 3px rgba(255,255,255,.35),inset 0 0 0 6px rgba(120,90,30,.35);line-height:1.15}
+  .medal small{font-size:10.5px;font-weight:700}
+  .medal b{font-family:"Noto Serif JP",serif;font-size:26px;font-weight:900;letter-spacing:-.02em}
+  .medal b em{font-style:normal;font-size:13px}
+  .medal i{font-style:normal;font-size:10px;font-weight:700;opacity:.8}
+  .reassure{font-size:12.5px;color:rgba(255,255,255,.75);margin-top:10px}
+  .reassure b{color:var(--us-light)}
+
+  /* お悩みチェック */
+  .check{background:var(--cream)}
+  .check h2{text-align:center}
+  .check .lead{text-align:center;margin:0 auto}
+  .ck-list{max-width:760px;margin:44px auto 0;display:grid;gap:12px;list-style:none}
+  .ck-list label{display:flex;gap:16px;align-items:center;background:#fff;border:1px solid #E8DFCC;border-radius:14px;padding:18px 20px;cursor:pointer;font-weight:700;font-size:16px;transition:border-color .2s,box-shadow .2s,transform .2s}
+  .ck-list label:hover{transform:translateX(4px)}
+  .ck-list input{position:absolute;opacity:0;pointer-events:none}
+  .ck-box{flex:none;width:28px;height:28px;border-radius:8px;border:2px solid #CDBE9C;display:grid;place-items:center;transition:.2s}
+  .ck-box svg{width:18px;height:18px;stroke:#fff;stroke-width:3.2;fill:none;stroke-dasharray:24;stroke-dashoffset:24;transition:stroke-dashoffset .35s ease}
+  .ck-list input:checked + .ck-box{background:var(--navy);border-color:var(--navy)}
+  .ck-list input:checked + .ck-box svg{stroke-dashoffset:0}
+  .ck-list input:checked ~ span{color:var(--navy)}
+  .ck-list label:has(input:checked){border-color:var(--us);box-shadow:0 8px 24px rgba(201,169,98,.25)}
+  .ck-list input:focus-visible + .ck-box{outline:3px solid var(--us);outline-offset:2px}
+  .ck-result{max-width:760px;margin:26px auto 0;text-align:center;background:var(--navy);color:#fff;border-radius:16px;padding:26px 22px}
+  .ck-result .ck-n{font-family:"Noto Serif JP",serif;font-size:15px}
+  .ck-result .ck-n b{font-size:40px;color:var(--us-light);margin:0 4px;font-variant-numeric:lining-nums}
+  .ck-result p.ck-msg{margin-top:6px;font-size:15px;line-height:1.8}
+  .ck-result p.ck-msg em{font-style:normal;color:var(--us-light);font-weight:700}
+  .ck-arrow{display:block;width:0;height:0;margin:34px auto 0;border-left:46px solid transparent;border-right:46px solid transparent;border-top:28px solid var(--navy)}
+
+  /* 比較表 */
+  .compare-sec{background:#fff}
+  .compare-sec h2{text-align:center}
+  .compare-sec .lead{text-align:center;margin:0 auto}
+  .cmp-scroll{overflow-x:auto;margin-top:44px;-webkit-overflow-scrolling:touch}
+  .cmp{width:100%;min-width:640px;border-collapse:separate;border-spacing:0;font-size:14.5px}
+  .cmp th,.cmp td{padding:18px 14px;text-align:center;border-bottom:1px solid var(--line);vertical-align:middle}
+  .cmp thead th{font-size:14px;font-weight:700;color:var(--muted);background:var(--gray)}
+  .cmp tbody th{text-align:left;font-weight:700;white-space:nowrap;background:var(--gray);width:150px}
+  .cmp .us{background:#FBF6EA;border-left:3px solid var(--us);border-right:3px solid var(--us);font-weight:700;color:var(--navy)}
+  .cmp thead .us{background:var(--navy);color:#fff;font-size:15px;border-radius:14px 14px 0 0;border-color:var(--navy)}
+  .cmp tbody tr:last-child .us{border-bottom:3px solid var(--us);border-radius:0 0 14px 14px}
+  .cmp .mk{display:block;font-size:24px;line-height:1;margin-bottom:6px;font-family:"Inter",sans-serif}
+  .cmp .us .mk{color:var(--us-2)}
+  .cmp td:not(.us) .mk{color:#9aa3b2}
+  .cmp-note{font-size:12px;color:var(--muted);margin-top:14px}
+  .cmp-note a{text-decoration:underline}
+
+  /* 代表あいさつ */
+  .greeting{max-width:720px;margin:34px 0 0;background:#fff;border:1px solid #ECE6DA;border-radius:16px;padding:30px 30px 26px;position:relative}
+  .greeting::before{content:"“";position:absolute;top:-28px;left:20px;font-family:"Cormorant Garamond",serif;font-size:96px;line-height:1;color:var(--us)}
+  .greeting p{font-size:15.5px;line-height:2;margin-bottom:14px}
+  .greeting .sign{text-align:right;font-family:"Noto Serif JP",serif;font-weight:700;margin:0}
+  .greeting .sign small{display:block;font-family:"Inter",sans-serif;font-weight:500;font-size:12px;color:var(--muted)}
+
+  /* 最後の安心 */
+  .safe3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:760px;margin:30px auto 34px;list-style:none}
+  .safe3 li{border:1px solid rgba(201,169,98,.45);border-radius:14px;padding:18px 10px;font-size:14px;line-height:1.6}
+  .safe3 li b{display:block;font-family:"Noto Serif JP",serif;color:var(--us-light);font-size:17px;margin-bottom:4px}
+  @media (max-width:640px){
+    .medal{width:88px;height:88px}.medal b{font-size:21px}
+    .ck-list label{font-size:15px;padding:15px 16px}
+    .safe3{grid-template-columns:1fr}
+    .greeting{padding:26px 20px 22px}
+  }
+
+  /* ===== newfolk風：開幕ロゴ・ステートメント ===== */
+  #manifesto,#yokosuka,.giant,.yuragi{display:none!important}
+  .wordmark{display:none!important}
+  .clock{display:flex!important}
+  @media (max-width:1100px){.clock{display:none!important}}
+  .logo{display:inline-flex;align-items:center;gap:10px}
+  .logo-badge{width:40px;height:40px;flex:none;border-radius:50%}
+  #intro{display:none}
+  .intro-on #intro{position:fixed;inset:0;z-index:9999;background:#07080C;color:#fff;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:34px;cursor:pointer}
+  .intro-on body{overflow:hidden}
+  .intro-logo{width:min(46vw,230px);height:auto}
+  .intro-logo .lg-globe *{stroke-dasharray:1 1;stroke-dashoffset:1;animation:lgDraw .8s cubic-bezier(.22,1,.36,1) forwards}
+  .intro-logo .lg-globe *:nth-child(2){animation-delay:.4s}.intro-logo .lg-globe *:nth-child(3){animation-delay:.5s}.intro-logo .lg-globe *:nth-child(4){animation-delay:.6s}.intro-logo .lg-globe *:nth-child(5){animation-delay:.7s}.intro-logo .lg-globe *:nth-child(6){animation-delay:.8s}.intro-logo .lg-globe *:nth-child(1){animation-delay:.3s}
+  @keyframes lgDraw{to{stroke-dashoffset:0}}
+  .intro-row{display:flex;align-items:baseline;gap:14px;font-family:"Inter",sans-serif}
+  .intro-num{font-size:13px;color:var(--us);font-variant-numeric:tabular-nums;width:3ch}
+  .intro-word{font-family:"Cormorant Garamond",serif;font-size:clamp(28px,5vw,46px);font-weight:600;letter-spacing:.08em;min-width:8ch}
+  .intro-skip{position:absolute;bottom:26px;font-size:11px;letter-spacing:.2em;color:rgba(255,255,255,.45);font-family:"Inter",sans-serif}
+
+  .statement{background:#07080C;color:#fff;padding:120px 0 110px;overflow:hidden}
+  .st-meta{display:flex;justify-content:space-between;font-family:"Inter",sans-serif;font-size:12px;letter-spacing:.16em;color:rgba(255,255,255,.55);border-bottom:1px solid rgba(201,169,98,.35);padding-bottom:14px;margin-bottom:50px;gap:10px;flex-wrap:wrap}
+  .st-big{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:clamp(64px,13vw,190px);line-height:.92;letter-spacing:-.02em}
+  .st-big span{display:block;overflow:hidden}
+  .st-big span i{display:inline-block;font-style:normal}
+  .st-big span:nth-child(2){padding-left:12%;color:var(--us)}
+  .st-big span:nth-child(3){padding-left:24%;font-style:italic}
+  .st-jp{margin-top:46px;max-width:620px;margin-left:auto;font-size:17px;line-height:2.1;color:rgba(255,255,255,.85)}
+  .st-jp b{font-family:"Noto Serif JP",serif;font-size:clamp(20px,2.6vw,26px);display:block;color:#fff;margin-bottom:10px}
+  .why-num{font-family:"Inter",sans-serif!important;letter-spacing:.1em}
+  footer .foot-logo{width:72px;height:72px;margin-bottom:12px}
 </style>
 </head>
 <body>
+<script>try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!sessionStorage.getItem('ywdIntro')){document.documentElement.classList.add('intro-on')}}catch(e){}</script>
+<div id="intro" aria-hidden="true">
+  <svg class="intro-logo" viewBox="0 0 200 200" role="img" aria-label="Yokosuka_web_design ロゴ">
+  <defs>
+    <path id="lgTopI" d="M30,100 A70,70 0 0 1 170,100"/>
+    <path id="lgBotI" d="M14,100 A86,86 0 0 0 186,100"/>
+    <clipPath id="lgClipI"><circle cx="100" cy="100" r="47"/></clipPath>
+  </defs>
+  <circle class="lg-disc" cx="100" cy="100" r="97" fill="#000" stroke="#fff" stroke-width="3.5"/>
+  <g class="lg-ring">
+    <text fill="#fff" font-family="Inter,Arial,sans-serif" font-weight="900" font-size="23" letter-spacing="2.5" text-anchor="middle"><textPath href="#lgTopI" startOffset="50%">YOKOSUKA</textPath></text>
+    <text fill="#fff" font-family="Inter,Arial,sans-serif" font-weight="900" font-size="20" letter-spacing="1.5" text-anchor="middle"><textPath href="#lgBotI" startOffset="50%">WEB_DESIGN</textPath></text>
+    <text fill="#fff" font-size="13" text-anchor="middle" x="22" y="105">★</text>
+    <text fill="#fff" font-size="13" text-anchor="middle" x="178" y="105">★</text>
+  </g>
+  <circle cx="100" cy="100" r="56" fill="#fff"/>
+  <circle cx="100" cy="100" r="49" fill="#000"/>
+  <g class="lg-globe" clip-path="url(#lgClipI)" fill="none" stroke="#fff" stroke-width="4.5">
+    <path pathLength="1" d="M100,50 V150"/>
+    <ellipse pathLength="1" cx="100" cy="100" rx="22" ry="50"/>
+    <ellipse pathLength="1" cx="100" cy="100" rx="40" ry="50"/>
+    <path pathLength="1" d="M50,100 H150"/>
+    <path pathLength="1" d="M52,78 Q100,70 148,78"/>
+    <path pathLength="1" d="M52,122 Q100,130 148,122"/>
+  </g>
+</svg>
+  <div class="intro-row"><span class="intro-num" id="introNum">000</span><span class="intro-word" id="introWord">ENGLISH</span></div>
+  <span class="intro-skip">TAP TO SKIP</span>
+</div>
 
 <div class="progress" id="progress"></div>
 
 <header id="header">
   <div class="wrap nav">
-    <a href="#top" class="logo">Yokosuka<span>_</span>web<span>_</span>design</a>
+    <a href="#top" class="logo"><svg class="logo-badge" viewBox="0 0 200 200" role="img" aria-label="Yokosuka_web_design ロゴ">
+  <defs>
+    <path id="lgTopH" d="M30,100 A70,70 0 0 1 170,100"/>
+    <path id="lgBotH" d="M14,100 A86,86 0 0 0 186,100"/>
+    <clipPath id="lgClipH"><circle cx="100" cy="100" r="47"/></clipPath>
+  </defs>
+  <circle class="lg-disc" cx="100" cy="100" r="97" fill="#000" stroke="#fff" stroke-width="3.5"/>
+  <g class="lg-ring">
+    <text fill="#fff" font-family="Inter,Arial,sans-serif" font-weight="900" font-size="23" letter-spacing="2.5" text-anchor="middle"><textPath href="#lgTopH" startOffset="50%">YOKOSUKA</textPath></text>
+    <text fill="#fff" font-family="Inter,Arial,sans-serif" font-weight="900" font-size="20" letter-spacing="1.5" text-anchor="middle"><textPath href="#lgBotH" startOffset="50%">WEB_DESIGN</textPath></text>
+    <text fill="#fff" font-size="13" text-anchor="middle" x="22" y="105">★</text>
+    <text fill="#fff" font-size="13" text-anchor="middle" x="178" y="105">★</text>
+  </g>
+  <circle cx="100" cy="100" r="56" fill="#fff"/>
+  <circle cx="100" cy="100" r="49" fill="#000"/>
+  <g class="lg-globe" clip-path="url(#lgClipH)" fill="none" stroke="#fff" stroke-width="4.5">
+    <path pathLength="1" d="M100,50 V150"/>
+    <ellipse pathLength="1" cx="100" cy="100" rx="22" ry="50"/>
+    <ellipse pathLength="1" cx="100" cy="100" rx="40" ry="50"/>
+    <path pathLength="1" d="M50,100 H150"/>
+    <path pathLength="1" d="M52,78 Q100,70 148,78"/>
+    <path pathLength="1" d="M52,122 Q100,130 148,122"/>
+  </g>
+</svg><span class="logo-t">Yokosuka<span>_</span>web<span>_</span>design</span></a>
+    <span class="clock" aria-label="横須賀の現在時刻"><i></i>YOKOSUKA <b id="clock">--:--</b> JST</span>
     <button class="menu-btn" id="menuBtn" aria-label="メニュー"><span></span><span></span><span></span></button>
     <ul id="menu">
-      <li><a href="#story">なぜ英語？</a></li>
+      <li><a href="#check">30秒チェック</a></li>
       <li><a href="#why">選ばれる理由</a></li>
+      <li><a href="#compare-table">比較</a></li>
       <li><a href="#price">料金</a></li>
       <li><a href="#flow">流れ</a></li>
       <li><a href="#faq">よくある質問</a></li>
@@ -685,6 +913,9 @@
   <div class="hero-photo" aria-hidden="true"></div>
   <div class="grid-bg"></div>
   <div class="spot" id="spot"></div>
+  <div class="wordmark" aria-hidden="true"><span id="wordmark">YOKOSUKA&nbsp;WEB&nbsp;DESIGN&nbsp;&nbsp;YOKOSUKA&nbsp;WEB&nbsp;DESIGN&nbsp;&nbsp;</span></div>
+  <svg class="yuragi" viewBox="0 0 600 600" aria-hidden="true"><defs><radialGradient id="yg" cx="40%" cy="35%" r="65%"><stop offset="0" stop-color="#E2C98C" stop-opacity=".55"/><stop offset="1" stop-color="#C9A962" stop-opacity="0"/></radialGradient></defs>
+    <path id="blob" fill="url(#yg)" d="M300,80C410,80,520,170,520,300S420,520,300,520,80,430,80,300,190,80,300,80Z"/></svg>
   <div class="wrap">
     <div>
       <div class="hero-tag reveal"><i></i>いまこの瞬間も、英語で検索されています</div>
@@ -695,13 +926,16 @@
       </h1>
       <p class="en-sub reveal delay-1">Don't let your shop get skipped <span>★</span> Speak their language.</p>
       <p class="reveal delay-2">基地の外国人のお客様は、まず<b>Googleマップを英語で検索</b>します。英語の情報がないお店は、味やサービスを知ってもらう前にスルーされてしまいます。米軍基地で働くスタッフが、翻訳から公開・更新まで丸ごと担当します。</p>
-      <div class="btns reveal delay-3">
-        <a href="tel:09030652371" class="btn btn-us btn-call magnet">📞 いますぐ無料で相談する</a>
-        <a href="#calc" class="btn btn-ghost magnet">うちの店、いくら逃してる？ →</a>
+      <div class="medals reveal delay-2" aria-label="特長">
+        <div class="medal"><small>試作</small><b>0<em>円</em></b><i>見てから決める</i></div>
+        <div class="medal"><small>公開まで</small><b>1<em>週間</em></b><i>素材がそろえば</i></div>
+        <div class="medal"><small>基地勤務</small><b>14<em>年</em></b><i>現役スタッフ</i></div>
       </div>
-      <ul class="trust reveal delay-3">
-        <li>相談・見積は無料</li><li>その場で決めなくてOK</li><li>やりとりは全部日本語</li><li>日本語だけのサイトもOK</li>
-      </ul>
+      <div class="btns reveal delay-3">
+        <a href="tel:09030652371" class="btn btn-us btn-call magnet">📞 無料で試作を頼む</a>
+        <a href="#check" class="btn btn-ghost magnet">うちの店は大丈夫？ 30秒チェック →</a>
+      </div>
+      <p class="reassure reveal delay-3">相談・試作は<b>0円</b>。<b>しつこい営業はしません。</b>見てから断ってもOKです。</p>
     </div>
 
     <div class="phone-wrap reveal delay-2" aria-hidden="true">
@@ -739,17 +973,50 @@
   <div class="scroll-hint">SCROLL</div>
 </section>
 
-<!-- ===== Cross marquee ===== -->
-<div class="cross" aria-hidden="true">
-  <div class="band b1"><div class="track">
-    <span>We speak English</span><span>英語版ホームページ</span><span>Open now</span><span>Google Maps Ready</span><span>メニュー翻訳</span><span>Made in Yokosuka</span><span>日英切替</span>
-    <span>We speak English</span><span>英語版ホームページ</span><span>Open now</span><span>Google Maps Ready</span><span>メニュー翻訳</span><span>Made in Yokosuka</span><span>日英切替</span>
-  </div></div>
-  <div class="band b2"><div class="track">
-    <span>Don't get skipped</span><span>スルーされない店へ</span><span>Mobile First</span><span>日本語サイトもOK</span><span>スマホ対応</span><span>Call · Map · Book</span><span>地元・横須賀</span>
-    <span>Don't get skipped</span><span>スルーされない店へ</span><span>Mobile First</span><span>日本語サイトもOK</span><span>スマホ対応</span><span>Call · Map · Book</span><span>地元・横須賀</span>
-  </div></div>
+<!-- ===== Statement（newfolk風） ===== -->
+<section class="statement" id="statement">
+  <div class="wrap">
+    <div class="st-meta"><span>YOKOSUKA, JAPAN</span><span>35.2813° N, 139.6722° E</span><span>EST. ON BASE 14 YEARS</span></div>
+    <p class="st-big" id="stBig" aria-label="Be found. Be chosen. Be visited."><span><i>Be found.</i></span><span><i>Be chosen.</i></span><span><i>Be visited.</i></span></p>
+    <p class="st-jp"><b>見つけてもらう。選んでもらう。来てもらう。</b>英語で探している人に、あなたのお店を最初に見つけてもらう。そのために、基地の人が知りたいことから逆算して、伝わるホームページを作ります。</p>
+  </div>
+</section>
+
+<!-- ===== Giant marquee (STAND FOUNDATION 風) ===== -->
+<div class="giant" aria-hidden="true">
+  <div class="giant-track"><span>English&nbsp;Websites&nbsp;for&nbsp;Yokosuka&nbsp;★&nbsp;</span><span>English&nbsp;Websites&nbsp;for&nbsp;Yokosuka&nbsp;★&nbsp;</span></div>
 </div>
+
+<!-- ===== Manifesto（スクロールで言葉が満ちる） ===== -->
+<section class="manifesto" id="manifesto">
+  <div class="wrap">
+    <div class="mf-bar"><span>EST. YOKOSUKA</span><span class="mf-scroll">SCROLL<i></i></span><span>14 YEARS ON BASE</span></div>
+    <p class="mf-text" id="mfText"><span class="w">横須賀には、</span><span class="w">英語でお店を探している人が、</span><span class="w">毎日います。</span><span class="w">その人たちに、</span><span class="w">あなたのお店を見つけてもらう。</span><span class="w">わたしたちの仕事は、</span><span class="w">それだけです。</span></p>
+    <p class="mf-sub">Not just translation. <em>Websites base people actually tap.</em></p>
+  </div>
+</section>
+
+<!-- ===== お悩みチェック ===== -->
+<section class="check" id="check">
+  <div class="wrap">
+    <div style="text-align:center"><p class="eyebrow reveal">30-second check</p></div>
+    <h2 class="reveal">ひとつでも当てはまったら、<br><span class="mark">お客様を逃しているかもしれません</span></h2>
+    <p class="lead reveal">当てはまるものを押してみてください。</p>
+    <ul class="ck-list" id="ckList">
+      <li class="reveal"><label><input type="checkbox"><span class="ck-box"><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg></span><span>外国人のお客様が来るけど、英語で説明するのが大変</span></label></li>
+      <li class="reveal"><label><input type="checkbox"><span class="ck-box"><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg></span><span>Googleマップに英語の口コミが付いている</span></label></li>
+      <li class="reveal"><label><input type="checkbox"><span class="ck-box"><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg></span><span>ホームページがない、または何年も更新していない</span></label></li>
+      <li class="reveal"><label><input type="checkbox"><span class="ck-box"><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg></span><span>メニューや料金が、日本語でしか書いていない</span></label></li>
+      <li class="reveal"><label><input type="checkbox"><span class="ck-box"><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg></span><span>「カード使える？」「予約いる？」と電話でよく聞かれる</span></label></li>
+      <li class="reveal"><label><input type="checkbox"><span class="ck-box"><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg></span><span>作りたい気持ちはあるけど、高そうで後回しにしている</span></label></li>
+    </ul>
+    <div class="ck-result reveal" aria-live="polite">
+      <p class="ck-n">当てはまった数<b id="ckN">0</b>/ 6</p>
+      <p class="ck-msg" id="ckMsg">押すと、ここに結果が出ます。</p>
+    </div>
+    <span class="ck-arrow" aria-hidden="true"></span>
+  </div>
+</section>
 
 <!-- ===== Problem ===== -->
 <section id="problem">
@@ -906,18 +1173,18 @@
     <p class="lead reveal">ただ訳すだけではなく、基地の人が「何を知りたいか」から逆算して作ります。</p>
     <div class="bento">
       <div class="bcard big tilt reveal">
-        <div class="why-num">REASON 01</div>
+        <div class="why-num">( 1 )</div>
         <h3>米軍基地で働く<br>スタッフが制作</h3>
         <p>横須賀の米軍基地で14年働いています。基地の同僚や友人が、お店選びでどんな情報を探しているかを日々聞いています。</p>
         <div class="big-en">BASE</div>
       </div>
       <div class="bcard sm tilt reveal delay-1">
-        <div class="why-num">REASON 02</div>
+        <div class="why-num">( 2 )</div>
         <h3>自然な英語で<br>伝わる翻訳</h3>
         <p>直訳ではなく、基地の人に自然に伝わる言い回しに整えます。</p>
       </div>
       <div class="bcard sm tilt reveal delay-2">
-        <div class="why-num">REASON 03</div>
+        <div class="why-num">( 3 )</div>
         <h3>地元・横須賀だから<br>すぐ相談できる</h3>
         <p>横須賀在住。お店に直接うかがってお話を聞けます。</p>
       </div>
@@ -929,6 +1196,29 @@
         <a href="#contact" class="btn btn-us magnet">相談してみる →</a>
       </div>
     </div>
+  </div>
+</section>
+
+<!-- ===== 比較表 ===== -->
+<section class="compare-sec" id="compare-table">
+  <div class="wrap">
+    <div style="text-align:center"><p class="eyebrow reveal">Compare</p></div>
+    <h2 class="reveal">ほかの作り方と、<span class="mark">比べてみてください</span></h2>
+    <p class="lead reveal">「どこに頼んでも同じでしょ？」と思っている方へ。</p>
+    <div class="cmp-scroll reveal">
+      <table class="cmp">
+        <thead><tr><th></th><th>一般的な制作会社</th><th>無料ツールで自作</th><th class="us">Yokosuka_web_design</th></tr></thead>
+        <tbody>
+          <tr><th>はじめの費用</th><td><span class="mk">△</span>10〜15万円前後から<br>が多い</td><td><span class="mk">◯</span>0円</td><td class="us"><span class="mk">◎</span>試作0円<br>初期0円のプランあり</td></tr>
+          <tr><th>英語ページ</th><td><span class="mk">△</span>別料金のことが多い</td><td><span class="mk">✕</span>自分で翻訳</td><td class="us"><span class="mk">◎</span>基地で働くスタッフが<br>自然な英語に</td></tr>
+          <tr><th>決める前に<br>完成形を見られる</th><td><span class="mk">✕</span>契約してから</td><td><span class="mk">—</span></td><td class="us"><span class="mk">◎</span>無料の試作を<br>見てから決める</td></tr>
+          <tr><th>お店の手間</th><td><span class="mk">△</span>打ち合わせ・原稿づくり</td><td><span class="mk">✕</span>全部自分で</td><td class="us"><span class="mk">◎</span>電話1本、<br>やりとりは日本語</td></tr>
+          <tr><th>基地の人の目線</th><td><span class="mk">—</span></td><td><span class="mk">—</span></td><td class="us"><span class="mk">◎</span>同僚が「何を知りたいか」<br>から作る</td></tr>
+          <tr><th>公開後の更新</th><td><span class="mk">△</span>会社による</td><td><span class="mk">✕</span>自分で</td><td class="us"><span class="mk">◎</span>月額プランなら<br>おまかせ</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="cmp-note">※ 一般的な例です。会社やサービスによって異なります。制作会社の費用は、<a href="https://imitsu.jp/list/hp-design/kanagawa/yokosuka" target="_blank" rel="noopener">アイミツ（横須賀市のホームページ制作会社）</a>に載っている目安です。</p>
   </div>
 </section>
 
@@ -1078,14 +1368,19 @@
     <!-- 顔写真：img/profile.jpg（正方形・横800px程度）を置くと自動で表示されます -->
     <div class="profile-photo reveal"><img src="img/profile.jpg" alt="小山 太郎" onerror="this.remove()"><span class="ph-empty">PHOTO</span><span class="tag">Hi, I'm Taro 👋</span></div>
     <div class="reveal delay-1">
-      <p class="eyebrow">Profile</p>
+      <p class="eyebrow">Message</p>
       <h2>小山 太郎<br><span class="en" style="font-size:16px;color:var(--muted);font-weight:600">Taro Koyama</span></h2>
       <p class="lead">横須賀の米軍基地で安全管理の仕事をしながら、地元のお店の英語化をお手伝いしています。基地の仲間から「お店の情報が英語で見つからない」という声を聞いたのがきっかけです。</p>
-      <dl>
+      <dl class="info-table">
         <dt>拠点</dt><dd>神奈川県横須賀市</dd>
         <dt>本業</dt><dd>基地従業員（14年）</dd>
         <dt>対応エリア</dt><dd>横須賀市内（その他の地域もご相談ください）</dd>
       </dl>
+      <div class="greeting">
+        <p>基地の同僚から「この店、気になるけど英語の情報がないから入りづらい」と聞くたびに、もったいないと思ってきました。味もサービスもいいのに、知られていないだけのお店が、横須賀にはたくさんあります。</p>
+        <p>わたしは制作会社ではなく、横須賀で暮らし、基地で働く一人の人間です。だからこそ、基地の人が何を知りたいかも、お店の方が忙しいことも分かります。まずは無料の試作を見てください。気に入らなければ、それで終わりで大丈夫です。</p>
+        <p class="sign">小山 太郎<small>Yokosuka_web_design</small></p>
+      </div>
     </div>
   </div>
 </section>
@@ -1115,6 +1410,11 @@
     <div><p class="eyebrow reveal">Give us a call</p></div>
     <h2 class="reveal">明日の<span class="en-q">“near me”</span>を、<br>あなたのお店に。</h2>
     <p class="lead reveal">「うちの店でも意味があるかな？」という段階でも大丈夫です。</p>
+    <ul class="safe3 reveal">
+      <li><b>相談・試作は0円</b>お金の話は、見てからで大丈夫</li>
+      <li><b>しつこい営業なし</b>合わなければ、断って終わり</li>
+      <li><b>全部日本語でOK</b>英語ができなくても大丈夫</li>
+    </ul>
     <a href="tel:09030652371" class="tel reveal">090-3065-2371</a>
     <p class="hours reveal">勤務中で出られないときは、着信を見て必ず折り返します。</p>
     <div class="say reveal">
@@ -1137,6 +1437,30 @@
 
 <footer>
   <div class="wrap">
+    <svg class="foot-logo" viewBox="0 0 200 200" role="img" aria-label="Yokosuka_web_design ロゴ">
+  <defs>
+    <path id="lgTopF" d="M30,100 A70,70 0 0 1 170,100"/>
+    <path id="lgBotF" d="M14,100 A86,86 0 0 0 186,100"/>
+    <clipPath id="lgClipF"><circle cx="100" cy="100" r="47"/></clipPath>
+  </defs>
+  <circle class="lg-disc" cx="100" cy="100" r="97" fill="#000" stroke="#fff" stroke-width="3.5"/>
+  <g class="lg-ring">
+    <text fill="#fff" font-family="Inter,Arial,sans-serif" font-weight="900" font-size="23" letter-spacing="2.5" text-anchor="middle"><textPath href="#lgTopF" startOffset="50%">YOKOSUKA</textPath></text>
+    <text fill="#fff" font-family="Inter,Arial,sans-serif" font-weight="900" font-size="20" letter-spacing="1.5" text-anchor="middle"><textPath href="#lgBotF" startOffset="50%">WEB_DESIGN</textPath></text>
+    <text fill="#fff" font-size="13" text-anchor="middle" x="22" y="105">★</text>
+    <text fill="#fff" font-size="13" text-anchor="middle" x="178" y="105">★</text>
+  </g>
+  <circle cx="100" cy="100" r="56" fill="#fff"/>
+  <circle cx="100" cy="100" r="49" fill="#000"/>
+  <g class="lg-globe" clip-path="url(#lgClipF)" fill="none" stroke="#fff" stroke-width="4.5">
+    <path pathLength="1" d="M100,50 V150"/>
+    <ellipse pathLength="1" cx="100" cy="100" rx="22" ry="50"/>
+    <ellipse pathLength="1" cx="100" cy="100" rx="40" ry="50"/>
+    <path pathLength="1" d="M50,100 H150"/>
+    <path pathLength="1" d="M52,78 Q100,70 148,78"/>
+    <path pathLength="1" d="M52,122 Q100,130 148,122"/>
+  </g>
+</svg>
     <span class="en">© <span id="year"></span> Yokosuka_web_design</span>
     <span>神奈川県横須賀市のホームページ制作（英語版・日本語サイト）</span>
     <p class="credit">Photos: U.S. Navy photos by MC1 Matt Riggs, MCSN Adam Isenhower, MC3 August Clawson, MC2 Tyler Crowley and MCSA Krystofer N. Belknap, via DVIDS. Sample shop photos: Pexels.<br>
@@ -1144,7 +1468,17 @@
   </div>
 </footer>
 
-<a href="tel:09030652371" class="float-cta" id="floatCta"><i></i>📞 タップで無料相談<small>契約しなくてOK</small></a>
+<a href="tel:09030652371" class="cta-badge" id="floatCta" aria-label="電話で無料相談（090-3065-2371）">
+  <svg class="cb-ring" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="cbc" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs>
+    <text><textPath href="#cbc">FREE CONSULTATION ★ CALL NOW ★ 無料相談 ★ </textPath></text></svg>
+  <span class="cb-core"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg></span>
+</a>
+<nav class="tabbar" aria-label="クイックメニュー">
+  <a href="#works"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg>サンプル</a>
+  <a href="#price"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 2v20M17 6H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>料金</a>
+  <a class="tb-line line-link" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>LINE</a>
+  <a href="tel:09030652371" class="tb-call"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg>電話で相談</a>
+</nav>
 
 <script>
   const $ = id => document.getElementById(id);
@@ -1437,6 +1771,135 @@
     catch { b.textContent = 'コピーできませんでした'; }
     setTimeout(() => b.textContent = '🔗 リンクをコピー', 2000);
   });
+</script>
+<script src="https://cdn.jsdelivr.net/npm/motion@11.11.13/dist/motion.js"></script>
+
+<script>
+(function () {
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const M = window.Motion;
+
+  // 時計（横須賀＝日本時間）
+  const ck = document.getElementById('clock');
+  const tick = () => { ck.textContent = new Intl.DateTimeFormat('ja-JP', { timeZone: 'Asia/Tokyo', hour: '2-digit', minute: '2-digit' }).format(new Date()); };
+  tick(); setInterval(tick, 15000);
+
+  // 回転CTA：少しスクロールしたら出す（お問い合わせ欄では隠す）
+  const badge = document.getElementById('floatCta'), contact = document.getElementById('contact');
+  const onScroll = () => {
+    const near = contact.getBoundingClientRect().top < innerHeight * 0.8;
+    badge.classList.toggle('show', scrollY > innerHeight * 0.6 && !near);
+  };
+  addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+  if (!M || reduce) return;          // Motion が読めない時・動きを減らす設定の時は静止状態で表示
+  const { animate, inView, scroll, stagger } = M;
+  document.documentElement.classList.add('js-motion');
+
+  // 見出しの文字をメカニカルに出す（Kataoka）
+  const splitText = el => {
+    const walk = node => {
+      [...node.childNodes].forEach(n => {
+        if (n.nodeType === 3) {
+          const frag = document.createDocumentFragment();
+          [...n.textContent].forEach(c => {
+            if (/\s/.test(c)) { frag.appendChild(document.createTextNode(c)); return; }
+            const sp = document.createElement('span'); sp.className = 'ch'; sp.textContent = c; frag.appendChild(sp);
+          });
+          n.replaceWith(frag);
+        } else if (n.nodeType === 1 && n.tagName !== 'BR') walk(n);
+      });
+    };
+    walk(el); el.classList.add('split');
+  };
+  document.querySelectorAll('section h2').forEach(h => {
+    if (h.closest('.hero')) return;
+    splitText(h);
+    inView(h, () => {
+      animate(h.querySelectorAll('.ch'), { opacity: [0, 1], y: ['0.55em', '0em'] },
+        { duration: 0.5, delay: stagger(0.018), ease: [0.22, 1, 0.36, 1] });
+    }, { amount: 0.4 });
+  });
+
+  // 巨大ワードマーク：スクロールに合わせて横に流れる
+  const wm = document.getElementById('wordmark');
+  scroll(animate(wm, { x: ['0%', '-25%'] }, { ease: 'linear' }), { target: document.getElementById('top'), offset: ['start start', 'end start'] });
+
+  // ゆらぎ：ブロブがゆっくり形を変えながら漂う（Leapy）
+  const blob = document.getElementById('blob');
+  const shapes = [
+    'M300,80C410,80,520,170,520,300S420,520,300,520,80,430,80,300,190,80,300,80Z',
+    'M310,70C440,95,530,190,505,320S400,535,285,525,70,440,90,295,180,45,310,70Z',
+    'M290,90C420,70,540,200,515,310S430,510,300,530,95,450,75,310,160,110,290,90Z'];
+  let k = 0;
+  setInterval(() => { k = (k + 1) % shapes.length; blob.setAttribute('d', shapes[k]); }, 4000);
+  blob.style.transition = 'd 4s ease-in-out';
+  animate('.yuragi', { y: [0, 24, 0], rotate: [0, 6, 0] }, { duration: 12, repeat: Infinity, ease: 'easeInOut' });
+
+  // マニフェスト：スクロールに合わせて言葉が灰色→白に満ちる（Orvante）
+  const words = [...document.querySelectorAll('#mfText .w')];
+  scroll(p => {
+    const n = Math.round(p * (words.length + 2));
+    words.forEach((w, i) => w.classList.toggle('on', i < n));
+  }, { target: document.getElementById('mfText'), offset: ['start 85%', 'end 45%'] });
+
+  // 回転CTA：ホバーで少し寄る
+  badge.addEventListener('pointerenter', () => animate(badge.querySelector('.cb-core'), { scale: [1, 1.12, 1] }, { duration: 0.5 }));
+})();
+</script>
+
+<script>
+(() => {
+  const boxes = [...document.querySelectorAll('#ckList input')];
+  const n = document.getElementById('ckN'), msg = document.getElementById('ckMsg');
+  const upd = () => {
+    const c = boxes.filter(b => b.checked).length;
+    n.textContent = c;
+    if (window.Motion && !matchMedia('(prefers-reduced-motion: reduce)').matches) Motion.animate(n, { scale: [1.35, 1] }, { duration: .35, ease: [.22, 1, .36, 1] });
+    msg.innerHTML = c === 0 ? '押すと、ここに結果が出ます。'
+      : c <= 2 ? 'いま、英語で探している人の何人かが、<em>あなたのお店に気づかず通り過ぎている</em>かもしれません。'
+      : 'かなりの確率で、<em>毎月お客様を逃しています。</em>まずは無料の試作で、英語版を見てみてください。<br><a href="tel:09030652371" class="btn btn-us btn-call" style="margin-top:14px">📞 無料で試作を頼む</a>';
+  };
+  boxes.forEach(b => b.addEventListener('change', upd));
+})();
+</script>
+
+<script>
+(() => {
+  const root = document.documentElement;
+  // ステートメントの出現
+  const st = document.getElementById('stBig');
+  if (window.Motion && st && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const lines = st.querySelectorAll('i');
+    lines.forEach(l => l.style.transform = 'translateY(105%)');
+    Motion.inView(st, () => { Motion.animate(lines, { transform: ['translateY(105%)', 'translateY(0)'] }, { duration: 1, delay: Motion.stagger(0.14), ease: [.22, 1, .36, 1] }); }, { amount: 0.3 });
+  }
+  if (!root.classList.contains('intro-on')) return;
+  const intro = document.getElementById('intro');
+  let done = false;
+  const finish = () => {
+    if (done) return; done = true;
+    try { sessionStorage.setItem('ywdIntro', '1'); } catch (e) {}
+    const end = () => { root.classList.remove('intro-on'); intro.remove(); };
+    if (window.Motion) { Motion.animate(intro, { transform: ['translateY(0)', 'translateY(-100%)'] }, { duration: .75, ease: [.76, 0, .24, 1] }); setTimeout(end, 780); }
+    else end();
+  };
+  intro.addEventListener('click', finish);
+  setTimeout(finish, 5000); // 保険
+  if (!window.Motion) { finish(); return; }
+  const { animate, stagger } = Motion;
+  const num = document.getElementById('introNum'), word = document.getElementById('introWord');
+  const words = ['ENGLISH', 'NEAR ME', 'YOKOSUKA', 'WEB_DESIGN'];
+  animate(0, 100, { duration: 1.8, ease: [.6, 0, .2, 1], onUpdate: v => {
+    num.textContent = String(Math.round(v)).padStart(3, '0');
+    word.textContent = words[Math.min(words.length - 1, Math.floor(v / 100 * words.length))];
+  } });
+  const logo = intro.querySelector('.intro-logo');
+  animate(logo, { opacity: [0, 1], transform: ['scale(.7)', 'scale(1)'] }, { duration: .9, ease: [.22, 1, .36, 1] });
+  animate(logo.querySelector('.lg-ring'), { transform: ['rotate(-120deg)', 'rotate(0deg)'] }, { duration: 1.6, ease: [.22, 1, .36, 1] });
+  logo.querySelector('.lg-ring').style.transformOrigin = '100px 100px';
+  setTimeout(finish, 2300);
+})();
 </script>
 </body>
 </html>
